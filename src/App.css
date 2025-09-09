@@ -1,0 +1,67 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('/space-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+
+.converter-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+  background: rgba(48, 198, 236, 0.234);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+input {
+  padding: 0.8rem;
+  font-size: 1.2rem;
+  border: 5px solid rgb(116, 115, 115);
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s ease;
+  background: rgba(255, 255, 255, 0.2); /* fondo translúcido */
+  color: #000000; /* texto negro */
+}
+
+.valid {
+  border: 2px solid #4CAF50; /* verde */
+}
+
+.invalid {
+  border: 2px solid #F44336; /* rojo */
+}
+
+.floating-bits {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.bit {
+  position: absolute;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #15acac;
+  user-select: none;
+}
+
